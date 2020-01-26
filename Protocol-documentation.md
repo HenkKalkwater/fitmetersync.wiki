@@ -9,6 +9,8 @@ The next layer seems to be some kind of link layer, as it contains an 'unique' a
 ## Frame structure
 The names are not official in any means, but I will use them in the rest of the documentation,
 
+Seems to correspond with [the packet structure used by IR:USER](https://www.3dbrew.org/wiki/IRUSER_Shared_Memory#Packet_structure)
+
 | Name          | offset (bytes) | lenght (bytes) | Description                                                                       |
 |---------------|----------------|----------------|-----------------------------------------------------------------------------------|
 | Magic?        | 0x0            | 0x1            | Always `a5`?                                                                      |
